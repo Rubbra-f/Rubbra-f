@@ -19,16 +19,16 @@
 ## 👨‍💻 Tentang saya
 
 <table width="100%">
-  <tr>
-    <td width="160" align="center" valign="middle">
+<tr>
+<td width="160" align="center" valign="middle">
       <img src="https://avatars.githubusercontent.com/u/197307576?v=4" alt="Avatar Dwi Prasetyo" width="140" />
-    </td>
-    <td valign="middle">
+</td>
+<td valign="middle">
 
 Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: backend dengan Python dan FastAPI, frontend dengan React dan Tailwind, lalu dikemas dengan Docker. Sekarang saya mengerjakan **EduBridge**, platform belajar dan asesmen adaptif untuk siswa dan guru, sambil mendalami AI dan data dengan Python.
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 - 🔭 **Sedang mengerjakan:** [EduBridge](https://github.com/Rubbra-f/EduBridge-Backend), platform belajar dan asesmen adaptif untuk siswa dan guru
@@ -45,16 +45,16 @@ Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: 
 </p>
 
 <table width="100%">
-  <tr valign="top">
-    <td width="25%">
+<tr valign="top">
+<td width="25%">
 
 **Bahasa**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-    </td>
-    <td width="25%">
+</td>
+<td width="25%">
 
 **Frontend**
 
@@ -63,8 +63,8 @@ Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: 
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 
-    </td>
-    <td width="25%">
+</td>
+<td width="25%">
 
 **Backend & Data**
 
@@ -74,8 +74,8 @@ Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-    </td>
-    <td width="25%">
+</td>
+<td width="25%">
 
 **Tools**
 
@@ -83,8 +83,8 @@ Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
