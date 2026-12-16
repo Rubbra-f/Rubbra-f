@@ -122,7 +122,7 @@ Saya **Dwi Prasetyo**, developer yang senang membangun web dari ujung ke ujung: 
 ## 🔗 Temukan saya
 
 <p align="center">
-  <a href="https://github.com/Rubbra-f"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Rubbra%2Df-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Rubbra-f"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Rubbra--f-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
